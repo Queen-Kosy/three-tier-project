@@ -1,0 +1,15 @@
+# Terraform
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/terraform.tfvars
+
+# Node
+node_modules/
+
+# Env files
+.env
+.env.*
+
+# Logs
+*.log
