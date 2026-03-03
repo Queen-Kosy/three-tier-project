@@ -30,3 +30,6 @@ The infrastructure is being intentionally designed for post-deployment penetrati
 - Node.js (Backend)
 - React (Frontend)
 - Docker
+## Architecture Diagram
+
+![PayCart Architecture](architecture/three-tier-architecture.png)
